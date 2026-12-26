@@ -1,7 +1,7 @@
 [project]
 name = "matstat-calc-task"
 version = "0.1.0"
-description = "Короткие решения трёх задач по математической статистике"
+description = "Короткие решения задач по математической статистике"
 requires-python = ">=3.12"
 dependencies = [
     "matplotlib>=3.8",
@@ -20,3 +20,5 @@ build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
 py-modules = ["runner"]
+packages = ["task5"]
+package-dir = {task5 = "5"}

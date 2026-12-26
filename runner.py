@@ -8,7 +8,7 @@ import sys
 
 def _run(script_name):
     parser = argparse.ArgumentParser(description="Запуск задачи по её номеру.")
-    parser.add_argument("task", type=int, choices=(1, 2, 3), help="Номер задачи")
+    parser.add_argument("task", type=int, choices=range(1, 9), help="Номер задачи")
     arguments = parser.parse_args()
 
     task_directory = Path(__file__).resolve().parent / str(arguments.task)
